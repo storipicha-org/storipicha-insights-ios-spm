@@ -37,13 +37,13 @@ with HTTP 401.
 
 ## Adding the package
 
-Xcode: File > Add Package Dependencies, enter this repository's URL and
+Xcode: File > Add Package Dependencies, enter https://github.com/storipicha-org/storipicha-insights-ios-spm.git and
 choose the exact version `0.1.0-alpha.3`.
 
 `Package.swift`:
 
 ```swift
-.package(url: "<this repository's URL>", exact: "0.1.0-alpha.3"),
+.package(url: "https://github.com/storipicha-org/storipicha-insights-ios-spm.git", exact: "0.1.0-alpha.3"),
 // in your target:
 .product(name: "StoriPichaInsights", package: "storipicha-insights-ios-spm"),
 ```
